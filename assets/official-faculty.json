@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-14",
+  "updated": "2026-11-12",
   "department": "cse",
   "source": "https://vu.edu.bd/academics/departments/computer-science-and-engineering/faculty-members",
   "faculty": [
@@ -7,7 +7,7 @@
       "name": "Shamim Ahmad",
       "designation": "Head",
       "email": "head.cse@vu.edu.bd",
-      "image": "",
+      "image": "https://portfolio.vu.edu.bd/uploads/02662.jpg",
       "profile": "https://vu.edu.bd/profile/02662/shamim-ahmad"
     },
     {
