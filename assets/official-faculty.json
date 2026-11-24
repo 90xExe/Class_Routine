@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-12",
+  "updated": "2026-11-24",
   "department": "cse",
   "source": "https://vu.edu.bd/academics/departments/computer-science-and-engineering/faculty-members",
   "faculty": [
@@ -294,7 +294,7 @@
       "name": "Afroza Islam",
       "designation": "Lecturer",
       "email": "afroza.islam@vu.edu.bd",
-      "image": "",
+      "image": "https://portfolio.vu.edu.bd/uploads/02651.jpg",
       "profile": "https://vu.edu.bd/profile/02651/afroza-islam"
     },
     {
