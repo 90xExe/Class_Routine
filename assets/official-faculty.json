@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-24",
+  "updated": "2026-12-02",
   "department": "cse",
   "source": "https://vu.edu.bd/academics/departments/computer-science-and-engineering/faculty-members",
   "faculty": [
@@ -114,13 +114,6 @@
       "email": "lima@vu.edu.bd",
       "image": "https://portfolio.vu.edu.bd/uploads/02385.jpg",
       "profile": "https://vu.edu.bd/profile/02385/ayesha-akter-lima"
-    },
-    {
-      "name": "Salma Akter Lima",
-      "designation": "Lecturer",
-      "email": "salma.cse@vu.edu.bd",
-      "image": "https://portfolio.vu.edu.bd/uploads/02397.png",
-      "profile": "https://vu.edu.bd/profile/02397/salma-akter-lima"
     },
     {
       "name": "Ipshita Tasnim Raha",
