@@ -1,5 +1,5 @@
 {
-  "updated": "2026-08-20",
+  "updated": "2026-12-11",
   "department": "nfe",
   "source": "https://vu.edu.bd/academics/departments/nutrition-and-food-engineering/faculty-members",
   "faculty": [
@@ -86,6 +86,62 @@
       "email": "trisa@vu.edu.bd",
       "image": "https://portfolio.vu.edu.bd/uploads/02744.jpg",
       "profile": "https://vu.edu.bd/profile/02744/afia-humyra-trisa"
+    },
+    {
+      "name": "M. Shahed Zaman, PhD",
+      "designation": "Professor",
+      "email": "zmshahed@ru.ac.bd",
+      "image": "https://vu.edu.bd/storage/uploads/adjunct-faculty/thumb/1796881918_Shahed.jpg",
+      "profile": ""
+    },
+    {
+      "name": "Md. Monirul Islam, PhD",
+      "designation": "Professor",
+      "email": "monirchem@ru.ac.bd",
+      "image": "https://vu.edu.bd/storage/uploads/adjunct-faculty/thumb/1796881991_Monirul.png",
+      "profile": ""
+    },
+    {
+      "name": "Md. Rezaul Haque Ansary, PhD",
+      "designation": "Professor",
+      "email": "ansary_chem@ru.ac.bd",
+      "image": "https://vu.edu.bd/storage/uploads/adjunct-faculty/thumb/1796882046_Rejaul.png",
+      "profile": ""
+    },
+    {
+      "name": "A. Nayeem Faruqui, PhD",
+      "designation": "Professor",
+      "email": "nayeemfaruqui@ru.ac.bd",
+      "image": "https://vu.edu.bd/storage/uploads/adjunct-faculty/thumb/1796882101_Nayeem.png",
+      "profile": ""
+    },
+    {
+      "name": "MD. Khaled Hossain, PhD",
+      "designation": "Professor",
+      "email": "khossain@ru.ac.bd",
+      "image": "https://vu.edu.bd/storage/uploads/adjunct-faculty/thumb/1796882171_khaled.png",
+      "profile": ""
+    },
+    {
+      "name": "MD. Zahangir Alam Saud, PhD",
+      "designation": "Professor",
+      "email": "zasaud@ru.ac.bd",
+      "image": "https://vu.edu.bd/storage/uploads/adjunct-faculty/thumb/1796882266_saud.png",
+      "profile": ""
+    },
+    {
+      "name": "Imtiaj Hasan, PhD",
+      "designation": "Professor",
+      "email": "imtiajbio@ru.ac.bd",
+      "image": "https://vu.edu.bd/storage/uploads/adjunct-faculty/thumb/1796882309_Imtiaj.png",
+      "profile": ""
+    },
+    {
+      "name": "M. Nurul Haque Mollah, PhD",
+      "designation": "Professor",
+      "email": "mollah.stat.bio@ru.ac.bd",
+      "image": "https://vu.edu.bd/storage/uploads/adjunct-faculty/thumb/1796882364_Nurul.png",
+      "profile": ""
     }
   ]
 }
